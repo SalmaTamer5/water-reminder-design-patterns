@@ -64,6 +64,6 @@ This project was developed as part of a software engineering course to apply des
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 Salma Tamer
